@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: lambda-authorizer
+  cloud:
+    function:
+          definition: tokenAuthorizerFunction
+
+logging:
+  config: classpath:logback.xml
+  level:
+    root: INFO
+
+permissions:
+  ADMIN: arn:aws:execute-api:.*:.*:.*\/GET\/admin.*,arn:aws:execute-api:.*:.*:.*\/POST\/admin.*,arn:aws:execute-api:.*:.*:.*\/PUT\/admin.*,arn:aws:execute-api:.*:.*:.*\/DELETE\/admin.*,arn:aws:execute-api:.*:.*:.*\/PATCH\/admin.*,arn:aws:execute-api:.*:.*:.*\/.*\/seller.*,arn:aws:execute-api:.*:.*:.*\/.*\/buyer.*
+  SELLER: arn:aws:execute-api:.*:.*:.*\/GET\/seller.*,arn:aws:execute-api:.*:.*:.*\/POST\/seller.*,arn:aws:execute-api:.*:.*:.*\/PUT\/seller.*,arn:aws:execute-api:.*:.*:.*\/DELETE\/seller.*,arn:aws:execute-api:.*:.*:.*\/PATCH\/seller.*
+  BUYER: arn:aws:execute-api:.*:.*:.*\/GET\/buyer.*,arn:aws:execute-api:.*:.*:.*\/POST\/buyer.*,arn:aws:execute-api:.*:.*:.*\/PUT\/buyer.*,arn:aws:execute-api:.*:.*:.*\/PATCH\/buyer.*,arn:aws:execute-api:.*:.*:.*\/DELETE\/buyer.*

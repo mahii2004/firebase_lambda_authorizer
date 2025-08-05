@@ -1,0 +1,225 @@
+2025-07-31 12:22:34 INFO  [main] c.s.l.LambdaAuthorizerApplication - Starting LambdaAuthorizerApplication using Java 17.0.10 with PID 20216 (D:\lambda-authorizer\target\classes started by mahen in D:\lambda-authorizer)
+2025-07-31 12:22:34 INFO  [main] c.s.l.LambdaAuthorizerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 12:22:36 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-07-31 12:22:36 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-07-31 12:22:36 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-31 12:22:36 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.19]
+2025-07-31 12:22:36 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-07-31 12:22:36 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2346 ms
+2025-07-31 12:22:37 INFO  [main] c.s.l.config.firebaseConfig - ✅ Firebase initialized successfully
+2025-07-31 12:22:37 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-07-31 12:22:37 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-07-31 12:22:37 INFO  [main] c.s.l.LambdaAuthorizerApplication - Started LambdaAuthorizerApplication in 4.513 seconds (process running for 6.495)
+2025-07-31 12:25:05 INFO  [main] c.s.l.LambdaAuthorizerApplication - Starting LambdaAuthorizerApplication using Java 17.0.10 with PID 11324 (D:\lambda-authorizer\target\classes started by mahen in D:\lambda-authorizer)
+2025-07-31 12:25:05 INFO  [main] c.s.l.LambdaAuthorizerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 12:25:07 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-07-31 12:25:07 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-07-31 12:25:07 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-31 12:25:07 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.19]
+2025-07-31 12:25:07 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-07-31 12:25:07 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2340 ms
+2025-07-31 12:25:08 INFO  [main] c.s.l.config.firebaseConfig - ✅ Firebase initialized successfully
+2025-07-31 12:25:08 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-07-31 12:25:08 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-07-31 12:25:08 INFO  [main] c.s.l.LambdaAuthorizerApplication - Started LambdaAuthorizerApplication in 3.959 seconds (process running for 5.047)
+2025-07-31 13:28:12 INFO  [main] c.s.l.LambdaAuthorizerApplication - Starting LambdaAuthorizerApplication using Java 17.0.10 with PID 21352 (D:\lambda-authorizer\target\classes started by mahen in D:\lambda-authorizer)
+2025-07-31 13:28:12 INFO  [main] c.s.l.LambdaAuthorizerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 13:28:13 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-07-31 13:28:13 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-07-31 13:28:13 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-31 13:28:13 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.19]
+2025-07-31 13:28:13 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-07-31 13:28:13 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1541 ms
+2025-07-31 13:28:13 INFO  [main] c.s.l.config.firebaseConfig - Loaded firebase credentials from local class path
+2025-07-31 13:28:14 INFO  [main] c.s.l.config.firebaseConfig - ✅ Firebase initialized successfully
+2025-07-31 13:28:14 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-07-31 13:28:14 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-07-31 13:28:14 INFO  [main] c.s.l.LambdaAuthorizerApplication - Started LambdaAuthorizerApplication in 3.051 seconds (process running for 4.511)
+2025-07-31 13:29:46 INFO  [main] c.s.l.LambdaAuthorizerApplication - Starting LambdaAuthorizerApplication using Java 17.0.10 with PID 14316 (D:\lambda-authorizer\target\classes started by mahen in D:\lambda-authorizer)
+2025-07-31 13:29:46 INFO  [main] c.s.l.LambdaAuthorizerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 13:29:47 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-07-31 13:29:47 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-07-31 13:29:47 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-31 13:29:47 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.19]
+2025-07-31 13:29:47 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-07-31 13:29:47 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1477 ms
+2025-07-31 13:29:47 INFO  [main] c.s.l.config.firebaseConfig -  ✅ Loaded firebase credentials from local class path
+2025-07-31 13:29:47 INFO  [main] c.s.l.config.firebaseConfig - ✅ Firebase initialized successfully
+2025-07-31 13:29:48 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-07-31 13:29:48 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-07-31 13:29:48 INFO  [main] c.s.l.LambdaAuthorizerApplication - Started LambdaAuthorizerApplication in 2.655 seconds (process running for 3.845)
+2025-07-31 13:48:39 INFO  [main] c.s.l.LambdaAuthorizerApplication - Starting LambdaAuthorizerApplication using Java 17.0.10 with PID 18844 (D:\lambda-authorizer\target\classes started by mahen in D:\lambda-authorizer)
+2025-07-31 13:48:39 INFO  [main] c.s.l.LambdaAuthorizerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 13:48:41 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-07-31 13:48:41 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-07-31 13:48:41 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-31 13:48:41 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.19]
+2025-07-31 13:48:41 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-07-31 13:48:41 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1648 ms
+2025-07-31 13:48:41 INFO  [main] c.s.l.config.FirebaseConfig -  ✅ Loaded firebase credentials from local class path
+2025-07-31 13:48:41 INFO  [main] c.s.l.config.FirebaseConfig - ✅ Firebase initialized successfully
+2025-07-31 13:48:42 INFO  [main] o.s.c.f.w.mvc.FunctionHandlerMapping - FunctionCatalog: org.springframework.cloud.function.context.catalog.BeanFactoryAwareFunctionRegistry@40c06358
+2025-07-31 13:48:42 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-07-31 13:48:42 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-07-31 13:48:42 INFO  [main] c.s.l.LambdaAuthorizerApplication - Started LambdaAuthorizerApplication in 3.123 seconds (process running for 4.279)
+2025-07-31 18:51:49 INFO  [main] c.s.l.LambdaAuthorizerApplication - Starting LambdaAuthorizerApplication using Java 17.0.10 with PID 19516 (D:\lambda-authorizer\target\classes started by mahen in D:\lambda-authorizer)
+2025-07-31 18:51:49 INFO  [main] c.s.l.LambdaAuthorizerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 18:51:52 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-07-31 18:51:52 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-07-31 18:51:52 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-31 18:51:52 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.19]
+2025-07-31 18:51:53 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-07-31 18:51:53 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3720 ms
+2025-07-31 18:51:53 INFO  [main] c.s.l.config.FirebaseConfig -  ✅ Loaded firebase credentials from local class path
+2025-07-31 18:51:53 INFO  [main] c.s.l.config.FirebaseConfig - ✅ Firebase initialized successfully
+2025-07-31 18:51:54 INFO  [main] o.s.c.f.w.mvc.FunctionHandlerMapping - FunctionCatalog: org.springframework.cloud.function.context.catalog.BeanFactoryAwareFunctionRegistry@664e848c
+2025-07-31 18:51:54 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-07-31 18:51:54 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-07-31 18:51:54 INFO  [main] c.s.l.LambdaAuthorizerApplication - Started LambdaAuthorizerApplication in 6.139 seconds (process running for 8.143)
+2025-07-31 19:22:56 INFO  [main] c.s.l.LambdaAuthorizerApplication - Starting LambdaAuthorizerApplication using Java 17.0.10 with PID 8684 (D:\lambda-authorizer\target\classes started by mahen in D:\lambda-authorizer)
+2025-07-31 19:22:56 INFO  [main] c.s.l.LambdaAuthorizerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 19:22:57 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-07-31 19:22:57 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-07-31 19:22:57 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-31 19:22:57 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.19]
+2025-07-31 19:22:58 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-07-31 19:22:58 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1884 ms
+2025-07-31 19:22:58 INFO  [main] c.s.l.config.FirebaseConfig -  ✅ Loaded firebase credentials from local class path
+2025-07-31 19:22:58 INFO  [main] c.s.l.config.FirebaseConfig - ✅ Firebase initialized successfully
+2025-07-31 19:22:58 INFO  [main] o.s.c.f.w.mvc.FunctionHandlerMapping - FunctionCatalog: org.springframework.cloud.function.context.catalog.BeanFactoryAwareFunctionRegistry@160b4809
+2025-07-31 19:22:58 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-07-31 19:22:58 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-07-31 19:22:58 INFO  [main] c.s.l.LambdaAuthorizerApplication - Started LambdaAuthorizerApplication in 3.583 seconds (process running for 4.921)
+2025-07-31 19:23:06 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-31 19:23:06 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-07-31 19:23:06 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 17 ms
+2025-07-31 19:23:06 INFO  [http-nio-8080-exec-1] c.s.l.F.TokenAuthorizerFunction - lambda authorizer triggered
+2025-07-31 19:23:07 INFO  [http-nio-8080-exec-1] c.s.l.service.TokenValidationService -  firebase Token validated 
+2025-07-31 19:23:08 INFO  [http-nio-8080-exec-1] c.s.l.F.TokenAuthorizerFunction - Token verified . UID: BHUtFq9GRCbdZgUKITaQqy4hQa83, Email: demo@gmail.com,role: buyer, phone : NOT_PROVIDED
+2025-07-31 19:23:08 INFO  [http-nio-8080-exec-1] c.s.l.util.PolicyBuilder - Building Allow policy for principle :BHUtFq9GRCbdZgUKITaQqy4hQa83 
+2025-07-31 19:25:54 INFO  [http-nio-8080-exec-5] c.s.l.F.TokenAuthorizerFunction - lambda authorizer triggered
+2025-07-31 19:25:54 ERROR [http-nio-8080-exec-5] c.s.l.service.TokenValidationService - token verification failed: Failed to parse Firebase ID token. Make sure you passed a string that represents a complete and valid JWT. See https://firebase.google.com/docs/auth/admin/verify-id-tokens for details on how to retrieve an ID token. 
+2025-07-31 19:25:54 ERROR [http-nio-8080-exec-5] c.s.l.F.TokenAuthorizerFunction - Authorization failed : invalid or expired token
+com.sashel.lambda_authorizer.service.TokenValidationService$TokenValidationException: invalid or expired token
+	at com.sashel.lambda_authorizer.service.TokenValidationService.validateToken(TokenValidationService.java:28)
+	at com.sashel.lambda_authorizer.Function.TokenAuthorizerFunction.apply(TokenAuthorizerFunction.java:40)
+	at com.sashel.lambda_authorizer.Function.TokenAuthorizerFunction.apply(TokenAuthorizerFunction.java:14)
+	at org.springframework.cloud.function.context.catalog.SimpleFunctionRegistry$FunctionInvocationWrapper.invokeFunctionAndEnrichResultIfNecessary(SimpleFunctionRegistry.java:958)
+	at org.springframework.cloud.function.context.catalog.SimpleFunctionRegistry$FunctionInvocationWrapper.invokeFunction(SimpleFunctionRegistry.java:904)
+	at org.springframework.cloud.function.context.catalog.SimpleFunctionRegistry$FunctionInvocationWrapper.doApply(SimpleFunctionRegistry.java:740)
+	at org.springframework.cloud.function.context.catalog.SimpleFunctionRegistry$FunctionInvocationWrapper.apply(SimpleFunctionRegistry.java:580)
+	at org.springframework.cloud.function.web.util.FunctionWebRequestProcessingHelper.processRequest(FunctionWebRequestProcessingHelper.java:132)
+	at org.springframework.cloud.function.web.mvc.FunctionController.post(FunctionController.java:142)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:925)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:830)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: com.google.firebase.auth.FirebaseAuthException: Failed to parse Firebase ID token. Make sure you passed a string that represents a complete and valid JWT. See https://firebase.google.com/docs/auth/admin/verify-id-tokens for details on how to retrieve an ID token.
+	at com.google.firebase.auth.FirebaseTokenVerifierImpl.newException(FirebaseTokenVerifierImpl.java:237)
+	at com.google.firebase.auth.FirebaseTokenVerifierImpl.parse(FirebaseTokenVerifierImpl.java:153)
+	at com.google.firebase.auth.FirebaseTokenVerifierImpl.verifyToken(FirebaseTokenVerifierImpl.java:99)
+	at com.google.firebase.auth.AbstractFirebaseAuth$3.execute(AbstractFirebaseAuth.java:307)
+	at com.google.firebase.auth.AbstractFirebaseAuth$3.execute(AbstractFirebaseAuth.java:304)
+	at com.google.firebase.internal.CallableOperation.call(CallableOperation.java:36)
+	at com.google.firebase.auth.AbstractFirebaseAuth.verifyIdToken(AbstractFirebaseAuth.java:269)
+	at com.google.firebase.auth.AbstractFirebaseAuth.verifyIdToken(AbstractFirebaseAuth.java:241)
+	at com.sashel.lambda_authorizer.service.TokenValidationService.validateToken(TokenValidationService.java:21)
+	... 58 common frames omitted
+Caused by: java.lang.IllegalArgumentException: com.google.common.io.BaseEncoding$DecodingException: Invalid input length 101
+	at com.google.common.io.BaseEncoding.decode(BaseEncoding.java:219)
+	at com.google.api.client.util.Base64.decodeBase64(Base64.java:106)
+	at com.google.api.client.json.webtoken.JsonWebSignature$Parser.parse(JsonWebSignature.java:545)
+	at com.google.api.client.auth.openidconnect.IdToken.parse(IdToken.java:155)
+	at com.google.firebase.auth.FirebaseTokenVerifierImpl.parse(FirebaseTokenVerifierImpl.java:143)
+	... 65 common frames omitted
+Caused by: com.google.common.io.BaseEncoding$DecodingException: Invalid input length 101
+	at com.google.common.io.BaseEncoding$Base64Encoding.decodeTo(BaseEncoding.java:969)
+	at com.google.common.io.BaseEncoding.decodeChecked(BaseEncoding.java:234)
+	at com.google.common.io.BaseEncoding.decode(BaseEncoding.java:217)
+	... 69 common frames omitted
+2025-07-31 19:25:54 WARN  [http-nio-8080-exec-5] c.s.l.util.PolicyBuilder - building Deny policy for Principle:unknown
+2025-07-31 19:26:07 INFO  [http-nio-8080-exec-6] c.s.l.F.TokenAuthorizerFunction - lambda authorizer triggered
+2025-07-31 19:26:07 INFO  [http-nio-8080-exec-6] c.s.l.service.TokenValidationService -  firebase Token validated 
+2025-07-31 19:26:08 INFO  [http-nio-8080-exec-6] c.s.l.F.TokenAuthorizerFunction - Token verified . UID: BHUtFq9GRCbdZgUKITaQqy4hQa83, Email: demo@gmail.com,role: buyer, phone : NOT_PROVIDED
+2025-07-31 19:26:08 INFO  [http-nio-8080-exec-6] c.s.l.util.PolicyBuilder - Building Allow policy for principle :BHUtFq9GRCbdZgUKITaQqy4hQa83 
+2025-07-31 19:40:36 INFO  [main] c.s.l.LambdaAuthorizerApplication - Starting LambdaAuthorizerApplication using Java 17.0.10 with PID 19496 (D:\lambda-authorizer\target\classes started by mahen in D:\lambda-authorizer)
+2025-07-31 19:40:36 INFO  [main] c.s.l.LambdaAuthorizerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 19:40:38 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-07-31 19:40:38 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-07-31 19:40:38 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-31 19:40:38 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.19]
+2025-07-31 19:40:38 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-07-31 19:40:38 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2472 ms
+2025-07-31 19:40:38 INFO  [main] c.s.l.config.FirebaseConfig -  ✅ Loaded firebase credentials from local class path
+2025-07-31 19:40:39 INFO  [main] c.s.l.config.FirebaseConfig - ✅ Firebase initialized successfully
+2025-07-31 19:40:39 INFO  [main] o.s.c.f.w.mvc.FunctionHandlerMapping - FunctionCatalog: org.springframework.cloud.function.context.catalog.BeanFactoryAwareFunctionRegistry@4f281aaf
+2025-07-31 19:40:39 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-07-31 19:40:40 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-07-31 19:40:40 INFO  [main] c.s.l.LambdaAuthorizerApplication - Started LambdaAuthorizerApplication in 5.243 seconds (process running for 7.166)
+2025-07-31 19:41:34 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-31 19:41:34 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-07-31 19:41:34 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-07-31 19:41:35 INFO  [http-nio-8080-exec-1] c.s.l.F.TokenAuthorizerFunction - lambda authorizer triggered
+2025-07-31 19:41:36 INFO  [http-nio-8080-exec-1] c.s.l.service.TokenValidationService -  firebase Token validated 
+2025-07-31 19:41:37 INFO  [http-nio-8080-exec-1] c.s.l.F.TokenAuthorizerFunction - Token verified . UID: BHUtFq9GRCbdZgUKITaQqy4hQa83, Email: demo@gmail.com,role: buyer, phone : NOT_PROVIDED
+2025-07-31 19:41:37 INFO  [http-nio-8080-exec-1] c.s.l.util.PolicyBuilder - Building Allow policy for principle :BHUtFq9GRCbdZgUKITaQqy4hQa83 
+2025-07-31 23:36:07 INFO  [main] c.s.l.LambdaAuthorizerApplication - Starting LambdaAuthorizerApplication using Java 17.0.10 with PID 15408 (D:\lambda-authorizer\target\classes started by mahen in D:\lambda-authorizer)
+2025-07-31 23:36:07 INFO  [main] c.s.l.LambdaAuthorizerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 23:36:09 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-07-31 23:36:09 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-07-31 23:36:09 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-31 23:36:09 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.19]
+2025-07-31 23:36:09 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-07-31 23:36:09 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2267 ms
+2025-07-31 23:36:09 INFO  [main] c.s.l.config.FirebaseConfig -  ✅ Loaded firebase credentials from local class path
+2025-07-31 23:36:09 INFO  [main] c.s.l.config.FirebaseConfig - ✅ Firebase initialized successfully
+2025-07-31 23:36:10 INFO  [main] o.s.c.f.w.mvc.FunctionHandlerMapping - FunctionCatalog: org.springframework.cloud.function.context.catalog.BeanFactoryAwareFunctionRegistry@4dad8ec0
+2025-07-31 23:36:10 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-07-31 23:36:10 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-07-31 23:36:10 INFO  [main] c.s.l.LambdaAuthorizerApplication - Started LambdaAuthorizerApplication in 3.946 seconds (process running for 5.648)
